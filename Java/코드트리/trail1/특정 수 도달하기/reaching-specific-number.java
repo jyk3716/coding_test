@@ -5,7 +5,7 @@ public class Main {
         // Please write your code here.
         Scanner sc = new Scanner(System.in);
 
-        double count = 0;
+        double count = 10;
         int sum = 0;
 
         for (int i = 0; i < 10; i++) {
@@ -16,7 +16,6 @@ public class Main {
                 count = i;
                 break;
             }
-            count = 10;
         }
         System.out.printf("%d %.1f", sum, (sum / count));
     }
